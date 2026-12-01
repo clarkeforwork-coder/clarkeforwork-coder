@@ -64,12 +64,12 @@ Python       30 mins               ▓░░░░░░░░░░░░░░
 ## ⚡ &nbsp;Recent Activity
 
 <!--START_SECTION:activity-->
-1. Created branch `office/pixel-a936` in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
-2. Pushed to [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
-3. Created branch `docs/governance` in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
-4. Created branch `tools/java-ci` in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
-5. Created branch `tools/java-precommit` in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
-6. Created branch `docs/anchor-cleanup` in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
+1. Closed issue #1 in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
+2. Closed issue #4 in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
+3. Closed PR #2 in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
+4. Closed PR #5 in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
+5. Closed PR #3 in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
+6. Merged PR #11 in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
 <!--END_SECTION:activity-->
 
 &nbsp;

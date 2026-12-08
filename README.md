@@ -64,12 +64,12 @@ Python       30 mins               ▓░░░░░░░░░░░░░░
 ## ⚡ &nbsp;Recent Activity
 
 <!--START_SECTION:activity-->
-1. Closed issue #1 in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
-2. Closed issue #4 in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
-3. Closed PR #2 in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
-4. Closed PR #5 in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
-5. Closed PR #3 in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
-6. Merged PR #11 in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
+1. Opened PR #13 in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
+2. Opened PR #12 in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
+3. Closed issue #1 in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
+4. Closed issue #4 in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
+5. Closed PR #2 in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
+6. Closed PR #5 in [clarkeforwork-coder/knowledge-spring](https://github.com/clarkeforwork-coder/knowledge-spring)
 <!--END_SECTION:activity-->
 
 &nbsp;

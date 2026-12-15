@@ -64,12 +64,12 @@ Python       30 mins               ▓░░░░░░░░░░░░░░
 ## ⚡ &nbsp;Recent Activity
 
 <!--START_SECTION:activity-->
-1. Merged PR #15 in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
-2. Opened PR #15 in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
-3. Merged PR #14 in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
-4. Opened PR #14 in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
-5. Created branch `rules/java-testing` in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
-6. Pushed to [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
+1. Created branch `rules/java-formatting` in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
+2. Pushed to [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
+3. Created branch `rules/java-logging` in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
+4. Merged PR #15 in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
+5. Opened PR #15 in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
+6. Merged PR #14 in [clarkeforwork-coder/dev-rule](https://github.com/clarkeforwork-coder/dev-rule)
 <!--END_SECTION:activity-->
 
 &nbsp;
